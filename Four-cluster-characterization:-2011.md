@@ -2,10 +2,10 @@
 
 Propose that the four clusters identified reflect the following four 'typologies' in terms of financial security:
 
-* **Cluster 1**: Highly Secure (40% of sample)
-* **Cluster 2**: Secure but worried (25%)
+* **Cluster 1: Highly Secure (40% of sample)** _Keeping up without much difficulty in bills and mortgage payments, unconstrained in ability to get credit, not cutting back on spending, generally do not need to take any action to resolve payment commitments, generally unconcerned about impact of austerity policies._
+* **Cluster 2: Secure but worried (25%)** _Similar to Cluster 1, but distinguished by higher rates of concern about impact of austerity policies, especially higher taxes._
 * **Cluster 3: Struggling to keep up (19%)** _Difficulty in mortgage payments, cutting back on spending, intending to increase savings over the next year, taking some kind of action to resolve payment commitments. Majority of households responded that they are struggling from time to time._
-* **Cluster 4: Falling behind (16%)** _As in Cluster 3, but highest proportion of households responding that they are falling behind or constantly struggling, feel most constrained in ability to get credit, taking more than one type of action to resolve payment commitments, more likely to look for a new job, most uncertain about future income._
+* **Cluster 4: Falling behind (16%)** _Similar to Cluster 3, but highest proportion of households responding that they are falling behind or constantly struggling, feel most constrained in ability to get credit, taking more than one type of action to resolve payment commitments, more likely to look for a new job, most uncertain about future income._
 
 Clusters 1 and 2 can be said to belong to same supercluster (Secure Households), ditto for clusters 3 and 4 (Insecure Households). The following variables illustrate the most salient differences between the four clusters:
 
@@ -68,7 +68,7 @@ Cluster 2 is distinguished by very high levels of concern (70%) about higher tax
 
 https://github.com/claussian/hh-typology/blob/master/charts/4clust_q2011_fiscimpact6.png
 
-Cluster 1 and 2 are clearly distinguished by the higher rates of non-concern about austerity policies in Cluster 1 (63%) compared to Cluster 2 (0%).
+Cluster 1 and 2 are clearly differentiated by the higher rates of non-concern about austerity policies in Cluster 1 (63%) compared to Cluster 2 (0%).
 
 **9. Response to austerity policies**
 
