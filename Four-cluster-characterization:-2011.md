@@ -5,8 +5,9 @@ I propose that the four clusters identified reflect the following four 'typologi
 * **Cluster 1**: Highly Secure (40% of sample)
 * **Cluster 2**: Secure but worried (25%)
 * **Cluster 3**: Struggling to keep up (19%)
-* **Cluster 4**: Falling behind (16%)
-Highest proportions of households falling behind or constantly struggling, feel most constrained in ability to get credit, taking more than one type of action to resolve payment commitments, more likely to look for a new job, most uncertain about future income.
+* **Cluster 4: Falling behind (16%)**
+
+_Highest proportions of households falling behind or constantly struggling, feel most constrained in ability to get credit, taking more than one type of action to resolve payment commitments, more likely to look for a new job, most uncertain about future income._
 
 Clusters 1 and 2 can be said to belong to same supercluster (Secure Households), ditto for clusters 3 and 4 (Insecure Households). The following variables illustrate the most salient differences between the four clusters:
 
