@@ -7,7 +7,7 @@ Propose that the four clusters identified reflect the following four 'typologies
 * **Cluster 3: Struggling to keep up (19%)** _Difficulty in mortgage payments, cutting back on spending, intending to increase savings over the next year, taking some kind of action to resolve payment commitments. Majority of households responded that they are struggling from time to time._
 * **Cluster 4: Falling behind (16%)** _Similar to Cluster 3, but highest proportion of households responding that they are falling behind or constantly struggling, feel most constrained in ability to get credit, taking more than one type of action to resolve payment commitments, more likely to look for a new job, most uncertain about future income._
 
-Clusters 1 and 2 can be said to belong to same supercluster (Secure Households), likewise for clusters 3 and 4 (Insecure Households). Using multidimensional scaling we can visualise the relative position of households to each other:
+Clusters 1 and 2 can be said to belong to same supercluster (Secure Households), likewise for clusters 3 and 4 (Insecure Households). Using multidimensional scaling (MDS) we can visualise the relative position of households to each other:
 ![](https://github.com/claussian/hh-typology/blob/master/charts/4clust_2011_mds.png)
 
 The following variables illustrate the most salient differences between the four clusters:
