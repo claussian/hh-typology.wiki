@@ -7,7 +7,7 @@ Propose that the four clusters identified reflect the following four 'typologies
 * **Cluster 3: Struggling to keep up (12%)** Difficulty in mortgage payments, cutting back on spending, intending to increase savings over the next year, taking some kind of action to resolve payment commitments. Majority of households responded that they are struggling from time to time.
 * **Cluster 4: Falling behind (15%)** Similar to Cluster 3, but highest proportion of households responding that they are falling behind or constantly struggling, feel most constrained in ability to get credit, taking more than one type of action to resolve payment commitments, more likely to look for a new job, most uncertain about future income.
 
-
+![](https://github.com/claussian/hh-typology/blob/master/charts/4clust_q2009_mds.png)
 
 
 **1. Difficulties paying for house in last year**
