@@ -12,6 +12,8 @@ Propose that the four clusters identified reflect the following four 'typologies
 
 **1. Difficulties paying for house in last year**
 
+![](https://github.com/claussian/hh-typology/blob/master/charts/4clust_q2009_billscc.png)
+
 **2. How well are you keeping up with bills or credit commitments?**
 
 **3. Put off spending because of concern that unable get credit**
