@@ -30,6 +30,9 @@ The map accessible via the demographics tab uses:
 
 ## Names, contact details and a brief biography of all participants.
 
+James A.Cattell 
+james@cattell.com
+Works in the Cabinet Office transparency and open data team. Previously worked in the Government Digital Service.
 
 
 ## A specific person should be named as the main contact
