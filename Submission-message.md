@@ -7,8 +7,10 @@
 > Submission should be emailed to dataviscompetition@bankofengland.co.uk, by 23.59 BST on Friday 1 May 2015, and include:
 > * A brief description of the visualisation, why you felt this was the best way to present the data, and any other datasets you used.
 > * Names, contact details and a brief biography of all participants. A specific person should be named as the main contact.
-> Your submission must be your own work and you must have the rights to use any materials, such as photographs, included in your submission.
-> Three criteria will be used to judge the entries. Is the visualization:
+> Your submission must be your own work and you must have the rights to use any materials, such as photographs, included in your submission. 
+> 
+> Three criteria will be used to judge the entries. 
+> Is the visualization:
 > * showing something novel or insightful that is relevant to the Bank?
 > * clear and easy to understand?
 > * aesthetically pleasing and original?
