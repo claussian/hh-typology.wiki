@@ -25,7 +25,7 @@ We want to further enable you to:
 * have multidimensional fun with valuable raw data
 
 
-## Any other datasets you used.
+## Any other datasets you used
 
 The map accessible via the demographics tab uses: 
 
