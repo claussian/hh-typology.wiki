@@ -37,5 +37,9 @@ GADM is a spatial database of the location of the world's administrative areas (
 
 The Regions were created from Digimap datasets downloaded from Boundary Download of "County" Boundaries and the "District Borough Unitary Authority" boundaries". These were loaded into ArcMap as Shape files and using the map at http://www.gos.gov.uk/common/docs/239408/442543 (which is accessed from http://www.gos.gov.uk/aboutusnat/) as the guide the Regions were identified and merged together from individual Counties, Unitary Authorites and Metropoliatain Districts. The Revision Date of the OS Boundary-Line data is April 2008.
 
+**Hanif Samad**
+Hanif Samad
+Hanif is an aspiring data scientist eager for a challenge. Trained in medical and genetic statistics at the London School of Hygiene and Tropical Medicine, he is on the hunt for opportunities that throw up the most interesting connections between data, analysis and real-world problems. He is currently an analyst in the public healthcare sector in Singapore, navigating its complex datascape and business requirements.
+
 Kind regards,
-Team ~~Samad~~  S. Catvis??
+Team ~~Samad~~  Catvis??
