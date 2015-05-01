@@ -19,7 +19,22 @@ Dear Bank of England,
 We used: 
 
 * Face to Face Household Survey data from 2009 through to 2011.
-* Shape files of the UK and Government office Regions from http://www.gadm.org/ and https://www.sharegeo.ac.uk/handle/10672/50. 
+
+Details
+
+Bank of England/NMG household survey data
+
+The Bank of England/NMG survey is an annual survey of households conducted by NMG Consulting on behalf of the Bank. It includes questions on households’ balance sheets and spending. The survey has been conducted annually since 2004, during September. Between 2004 and 2011 the survey was carried out face-to-face. The survey has been fully online since 2012. The first workbook contains individual survey responses from the face-to-face survey. The second workbook contains the online survey data. Results from each of the surveys are summarised in an annual article published each year in the Q4 Quarterly Bulletin. See the most recent QB article.
+ 
+The Bank of England/NMG survey data provide a more timely update of developments in households’ finances than other surveys, which are typically published with a longer lag. They also can be used to address the following One Bank Research Agenda questions:  
+What determines marginal propensities to consume across households and how they differ across household types? (Theme 4)
+What determines the distribution of household indebtedness and mortgage arrears? (Theme 4)
+How is the reliability of household datasets affected by survey methodology? (Theme 4)
+* Shape files of the UK and Government office Regions from http://www.gadm.org/ 
+GADM is a spatial database of the location of the world's administrative areas (or adminstrative boundaries) for use in GIS and similar software. Administrative areas in this database are countries and lower level subdivisions such as provinces, departments, bibhag, bundeslander, daerah istimewa, fivondronana, krong, landsvæðun, opština, sous-préfectures, counties, and thana. GADM describes where these administrative areas are (the "spatial features"), and for each area it provides some attributes, such as the name and variant names.
+* https://www.sharegeo.ac.uk/handle/10672/50. 
+
+The Regions were created from Digimap datasets downloaded from Boundary Download of "County" Boundaries and the "District Borough Unitary Authority" boundaries". These were loaded into ArcMap as Shape files and using the map at http://www.gos.gov.uk/common/docs/239408/442543 (which is accessed from http://www.gos.gov.uk/aboutusnat/) as the guide the Regions were identified and merged together from individual Counties, Unitary Authorites and Metropoliatain Districts. The Revision Date of the OS Boundary-Line data is April 2008.
 
 Kind regards,
 Team Samad
