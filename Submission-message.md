@@ -1,6 +1,7 @@
-# Here is the Bank of England ask:
+# Here is the [Bank of England ask](http://www.bankofengland.co.uk/research/Pages/onebank/dataviscomp.aspx):
 
 > We want to see what others can do with these data sets, to show something novel or insightful. The visualisation could for example be a static description of an interesting pattern or relationship in the data or the creation of an interactive app. You are free to focus on whatever you would like, as long as some of the newly available data is used!
+> finalist day on Thursday 4 June 2015. This will be held at the Bank of England (in London), where a shortlist of entrants will be asked to present their visualisation to an expert panel.
 
 Dear Bank of England,
 
