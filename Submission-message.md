@@ -1,4 +1,4 @@
-## Link to the visualization
+## Link to the visualisation
 
 https://hanifsamad.shinyapps.io/household-typology/
 
