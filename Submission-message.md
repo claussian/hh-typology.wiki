@@ -36,7 +36,7 @@ Hanif is an aspiring data scientist eager for a challenge. Trained in medical an
 
 **Christopher Jarvis**
 
-Christopher is a Biostatistician who is working towards a PhD in Spatial Statistics of Cluster randomised Trials at the London School of Hygiene and Tropical Medicine. He has experience in financial and medical analysis, with a main focus on prognostic modelling and Clinical trials in the area's of Cancer and Cardiovascular disease. 
+Christopher is a Biostatistician who is working towards a PhD in Spatial Statistics of Cluster randomised Trials at the London School of Hygiene and Tropical Medicine. He has experience in financial and medical analysis, with a main focus on prognostic modelling and Clinical trials in the areas of Cancer and Cardiovascular disease. 
 
 **James Arthur Cattell** 
 
