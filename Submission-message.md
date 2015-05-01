@@ -38,4 +38,4 @@ GADM is a spatial database of the location of the world's administrative areas (
 The Regions were created from Digimap datasets downloaded from Boundary Download of "County" Boundaries and the "District Borough Unitary Authority" boundaries". These were loaded into ArcMap as Shape files and using the map at http://www.gos.gov.uk/common/docs/239408/442543 (which is accessed from http://www.gos.gov.uk/aboutusnat/) as the guide the Regions were identified and merged together from individual Counties, Unitary Authorites and Metropoliatain Districts. The Revision Date of the OS Boundary-Line data is April 2008.
 
 Kind regards,
-Team Samad
+Team ~~Samad~~  S. Catvis??
