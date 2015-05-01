@@ -1,3 +1,50 @@
+## A brief description of the data visualisation (datavis)
+
+Using the annual household survey, we have attempted the answer the question:
+
+* Do financial attitudes correspond to financial positions?
+
+Our datavis: 
+
+* groups respondents according to perception of financial security
+* shows underlying factors influencing response patterns
+* shows fundamental patterns of economic household behaviour
+* distinguishes them from household’s actual financial position
+
+
+## Why you felt this was the best way to present the data
+
+We want to further enable you to: 
+
+* determine chains of causality
+* fine-tune evaluation of policy impact
+* have multidimensional fun with valuable raw data
+
+
+## Any other datasets you used.
+
+The map accessible via the demographics tab uses: 
+
+* derived Ordnance Survey shape files from gadm.org
+* a map image from gos.gov.uk
+
+## Names, contact details and a brief biography of all participants.
+
+
+
+## A specific person should be named as the main contact
+
+Hanif Samad 
+
+
+
+
+Kind regards, Team Samad
+
+
+***
+
+
 # Here is the [Bank of England ask](http://www.bankofengland.co.uk/research/Pages/onebank/dataviscomp.aspx):
 
 > We want to see what others can do with these data sets, to show something novel or **insightful**. The visualisation could for example be a static description of an **interesting pattern or relationship** in the data or the **creation of an interactive app**. You are free to focus on whatever you would like, as long as **some of the newly available data is used**!
