@@ -1,3 +1,7 @@
+## Link to the visualization
+
+https://hanifsamad.shinyapps.io/household-typology/
+
 ## A brief description of the data visualisation (datavis)
 
 Using the annual household survey, we have attempted the answer the question:
