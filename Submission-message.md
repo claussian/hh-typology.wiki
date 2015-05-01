@@ -90,5 +90,9 @@ The motivation for this visualization is to discover the underlying factors infl
 
 Hanif is an aspiring data scientist eager for a challenge. Trained in medical and genetic statistics at the London School of Hygiene and Tropical Medicine, he is on the hunt for opportunities that throw up the most interesting connections between data, analysis and real-world problems. He is currently an analyst in the public healthcare sector in Singapore, navigating its complex datascape and business requirements.
 
+**Christopher Jarvis**
+
+Christopher is a Biostatistician who is working towards a PhD in Spatial Statistics of Cluster randomised Trials at the London School of Hygiene and Tropical Medicine. He has experience in financial and medical analysis, with a main focus on prognostic modelling and Clinical trials in the area's of Cancer and Cardiovascular disease. 
+
 Kind regards,
 Team ~~Samad~~  Catvis??
