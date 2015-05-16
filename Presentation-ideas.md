@@ -15,3 +15,4 @@ Anything we could do, say or show at the Bank of England presentation. This is a
 ## Show
 
 * The original dataset and its journey to visualisation
+* Other examples of where MDS is used, preferably completely different to finance
