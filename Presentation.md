@@ -14,13 +14,17 @@ What we did.
   * Example to explain this point, if we group people into above and below 40 years of age then we find one of the groups are older
  
 
-# Distance Matrix
+# Distance Matrix & MDS & PAM
+
+I think the easiest way of explaining this is to use cities as an example. 
+Think of the globe with all the cities on it. 
+We can calculate a distance matrix representing how far each city is from one another
+MDS take the 3d globe and reduces it to 2d just like a map. 
+PAM then looks to split the cities into group based on how close they are. Maybe a bit like countries. 
 
 * This deals with categorical variables by normalising them within the boundary of [0, 1]
 * A distance matrix is like a spreadsheet with cites in the top row and the first column then all the cells represent how many miles it takes to travel between each city. With a distance of zero meaning that it is the same city.
 * This could be a slide showing distance from London to Paris etc so it's easy for them to understand
-
-# MDS & PAM
 
 * MDS is a method for reducing the number of dimension of your data. 
   * Example it is similar to the way we produce a 2d map of a 3d world. But in our situation we reduce from many dimensions to 2 dimensions so we can visualise the distances. 
