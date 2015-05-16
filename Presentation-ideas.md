@@ -4,6 +4,7 @@ Anything we could do, say or show at the Bank of England presentation. This is a
 
 * Chris and James to present
 * Hanif to answer questions
+* Print copies of handouts for judges (on recyclable paper)
 
 
 ## Say
