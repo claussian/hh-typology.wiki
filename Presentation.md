@@ -10,8 +10,8 @@ What we did.
 
 # Attitude variables. 
 * give a list in the handout and justify why we chose these
-* We kept the financial and demographic variables separate to prevent finding aritifical differences
-  * Example to explain this point, if we group people into above and below 40 years of age then we find one of the groups are older
+* We kept the financial and demographic variables separate to prevent finding artificial differences
+  * Example to explain this point, if we group people into above and below 40 years of age then we find one of the groups are older, this is artificial because we have made the groups differ by age
  
 
 # Distance Matrix & MDS & PAM
