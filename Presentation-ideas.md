@@ -9,5 +9,6 @@ Anything we could do, say or show at the Bank of England presentation. This is a
 ## Say
 
 * James to explain multidimensional scaling
+* All of our team work was done via the Internet, ie we never met
 
 ## Show
