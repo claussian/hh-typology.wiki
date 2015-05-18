@@ -26,6 +26,7 @@ Anything we could do, say or show at the Bank of England presentation. This is a
 * Opening: (Use submission template) We want to show how the Bank can identify underlying groups of respondents with regards to financial attitudes, separate from their actual financial position. The hope is that this represents an insight into the determinants of household economic behaviour.
 
 * Method: (Edit/clarify as necessary)
+
 1. We identified questions specifically related to financial attitude for three years of the household survey data. We then measured how similarly every pair of households answered these questions using a distance measure called Gower's distance.
 
 2. We then used Multidimensional scaling to project these distances onto two dimensions to visualize them, similar to projecting distances between cities onto a map. Multidimensional scaling finds a 2-dimensional representation of the data that best preserves the distances between the households.
