@@ -17,6 +17,7 @@ Anything we could do, say or show at the Bank of England presentation. This is a
 * The original dataset and its journey to visualisation
 * Other examples of where MDS is used, preferably completely different to finance
 * Where the presentation answers the three judging criteria:
+
 1.    Novel or insightful that is relevant to the Bank
 2.    Clear and easy to understand
 3.    Aesthetically pleasing and original
